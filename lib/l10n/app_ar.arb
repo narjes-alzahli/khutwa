@@ -1,0 +1,191 @@
+{
+  "@@locale": "ar",
+  "appName": "خطوة",
+  "@appName": {
+    "description": "The app name in Arabic"
+  },
+  "welcome": "مرحباً بك في خطوة",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "welcomeSubtitle": "خطوتك الأولى نحو اللياقة والرفاهية",
+  "@welcomeSubtitle": {
+    "description": "Welcome subtitle"
+  },
+  "getStarted": "ابدأ الآن",
+  "@getStarted": {
+    "description": "Get started button"
+  },
+  "signIn": "تسجيل الدخول",
+  "@signIn": {
+    "description": "Sign in button"
+  },
+  "signUp": "إنشاء حساب",
+  "@signUp": {
+    "description": "Sign up button"
+  },
+  "email": "البريد الإلكتروني",
+  "@email": {
+    "description": "Email label"
+  },
+  "password": "كلمة المرور",
+  "@password": {
+    "description": "Password label"
+  },
+  "phone": "رقم الهاتف",
+  "@phone": {
+    "description": "Phone number label"
+  },
+  "name": "الاسم",
+  "@name": {
+    "description": "Name label"
+  },
+  "home": "الرئيسية",
+  "@home": {
+    "description": "Home tab"
+  },
+  "stats": "الإحصائيات",
+  "@stats": {
+    "description": "Stats tab"
+  },
+  "community": "المجتمع",
+  "@community": {
+    "description": "Community tab"
+  },
+  "profile": "الملف الشخصي",
+  "@profile": {
+    "description": "Profile tab"
+  },
+  "todaySteps": "خطوات اليوم",
+  "@todaySteps": {
+    "description": "Today's steps label"
+  },
+  "distance": "المسافة",
+  "@distance": {
+    "description": "Distance label"
+  },
+  "duration": "المدة",
+  "@duration": {
+    "description": "Duration label"
+  },
+  "calories": "السعرات الحرارية",
+  "@calories": {
+    "description": "Calories label"
+  },
+  "startWalk": "ابدأ المشي",
+  "@startWalk": {
+    "description": "Start walk button"
+  },
+  "stopWalk": "إيقاف المشي",
+  "@stopWalk": {
+    "description": "Stop walk button"
+  },
+  "hideMap": "إخفاء الخريطة",
+  "@hideMap": {
+    "description": "Hide map toggle"
+  },
+  "showMap": "إظهار الخريطة",
+  "@showMap": {
+    "description": "Show map toggle"
+  },
+  "weeklyProgress": "التقدم الأسبوعي",
+  "@weeklyProgress": {
+    "description": "Weekly progress label"
+  },
+  "monthlyProgress": "التقدم الشهري",
+  "@monthlyProgress": {
+    "description": "Monthly progress label"
+  },
+  "achievements": "الإنجازات",
+  "@achievements": {
+    "description": "Achievements label"
+  },
+  "walkingCircles": "دوائر المشي",
+  "@walkingCircles": {
+    "description": "Walking circles label"
+  },
+  "joinCircle": "انضم إلى دائرة",
+  "@joinCircle": {
+    "description": "Join circle button"
+  },
+  "createCircle": "إنشاء دائرة",
+  "@createCircle": {
+    "description": "Create circle button"
+  },
+  "settings": "الإعدادات",
+  "@settings": {
+    "description": "Settings label"
+  },
+  "privacy": "الخصوصية",
+  "@privacy": {
+    "description": "Privacy label"
+  },
+  "language": "اللغة",
+  "@language": {
+    "description": "Language label"
+  },
+  "logout": "تسجيل الخروج",
+  "@logout": {
+    "description": "Logout button"
+  },
+  "arabic": "العربية",
+  "@arabic": {
+    "description": "Arabic language"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language"
+  },
+  "hideRoutes": "إخفاء المسارات",
+  "@hideRoutes": {
+    "description": "Hide routes toggle"
+  },
+  "privateAccount": "حساب خاص",
+  "@privateAccount": {
+    "description": "Private account toggle"
+  },
+  "km": "كم",
+  "@km": {
+    "description": "Kilometers unit"
+  },
+  "m": "م",
+  "@m": {
+    "description": "Meters unit"
+  },
+  "hours": "ساعات",
+  "@hours": {
+    "description": "Hours unit"
+  },
+  "minutes": "دقائق",
+  "@minutes": {
+    "description": "Minutes unit"
+  },
+  "seconds": "ثواني",
+  "@seconds": {
+    "description": "Seconds unit"
+  },
+  "timeline": "الجدول الزمني",
+  "@timeline": {
+    "description": "Timeline / feed section"
+  },
+  "like": "إعجاب",
+  "@like": {
+    "description": "Like button"
+  },
+  "comments": "تعليقات",
+  "@comments": {
+    "description": "Comments label"
+  },
+  "myCircles": "دوائري",
+  "@myCircles": {
+    "description": "My Circles section"
+  },
+  "explore": "استكشاف",
+  "@explore": {
+    "description": "Explore section"
+  },
+  "members": "أعضاء",
+  "@members": {
+    "description": "Members count label"
+  }
+}
